@@ -80,17 +80,30 @@ Once logged into the Windows Server 2025 desktop, complete these foundational st
 1. Open **Server Manager > Local Server**.
 2. Click the current **Computer name**, click **Change**, rename it to `DC01`, and reboot.
 
-### 1. Update the Server
+### 2. Configure Windows Update
 1. Search for windows update and install all necessary updates.
 
-### 3. Configure Static IP (`LabNet`)
-Run the following in an elevated **PowerShell** window (verify your internal adapter name first using `Get-NetAdapter`):
+### 3. Enable Remote Management
+1. Open **Server Manager > Local Server**, look for **Remote Management** and turn it **Enabled**.
+
+### 4. Configure Static IP (`Host-Only`)
+
+1. Open **Settings > Network & Internet > Select Adapter2** and changed it to static using below :
+
+``` 
+     • IP Address: 192.168.56.2
+     • Subnet Mask: 255.255.255.0
+     • Default Gateway: (Leave blank) — Leaving this empty prevents Windows from trying to route internet traffic through the isolated Host-Only network.
+     • Preferred DNS Server: 192.168.56.2 (or 127.0.0.1) — Pointing the server to itself ensures Active Directory and local DNS resolution work properly.
+```
+
+2. Run the following in an elevated **PowerShell** window (verify your internal adapter name first using `Get-NetAdapter`):
 
 ```powershell
 # Identify the internal network adapter (usually Ethernet)
 Get-NetAdapter
 
 # Assign Static IP and Loopback DNS (adjust InterfaceAlias if needed)
-New-NetIPAddress -InterfaceAlias "Ethernet" -IPAddress 192.168.10.1 -PrefixLength 24
+New-NetIPAddress -InterfaceAlias "Ethernet" -IPAddress 192.168.56.2 -PrefixLength 24
 Set-DnsClientServerAddress -InterfaceAlias "Ethernet" -ServerAddresses 127.0.0.1
 ```
