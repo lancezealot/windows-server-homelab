@@ -58,11 +58,3 @@ A step-by-step guide to creating and configuring a Windows 10 virtual machine (V
 4. Run `VBoxWindowsAdditions.exe`, follow the installer prompts, and **reboot** the VM.
 5. *(Optional)* Enable **Shared Clipboard** and **Drag and Drop** (`Bidirectional`) under **Devices** in the top menu.
 
-### 1. Connecting a Client Workstation (`PC01`)
-
-1. Create a new Windows 10 VM (`Win10-PC01`) with **4 GB RAM**, **2 vCPUs**, **40 GB Storage**, and **Adapter 1** attached to **NAT** and **Adapter 2** for **Host-Only** .
-2. After installing Windows 10, assign a static IP on `Host-Only`: 
-   * **IP Address:** `192.168.56.20`
-   * **Subnet Mask:** `255.255.255.0`
-   * **Preferred DNS:** `192.168.56.2`
-3. Join the domain via **Settings > System > About > Domain or workgroup** (or `sysdm.cpl`), enter `hiatus.local`, and authenticate with `unzwa\Administrator`.
