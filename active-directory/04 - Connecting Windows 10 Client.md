@@ -5,4 +5,4 @@
    * **IP Address:** `192.168.56.20`
    * **Subnet Mask:** `255.255.255.0`
    * **Preferred DNS:** `192.168.56.2`
-3. Join the domain via **Settings > System > About > Rename this PC (Advanced) > Click Change > Click Member Of > Select Domain** (or `sysdm.cpl`), enter `hiatus.local`, and authenticate with `unzwa\Administrator`.
+3. Join the domain via **Settings > System > About > Rename this PC (Advanced) > Click Change > Click Member Of > Select Domain** (or `sysdm.cpl`), enter `hiatus.local`, and authenticate with `unzwa\Administrator` using the domain admin account you made.
