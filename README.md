@@ -26,10 +26,10 @@ To simulate an enterprise network safely without interfering with your home Wi-F
 | VM Role | Hostname | OS | RAM | vCPUs | Storage | Network Adapters |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Domain Controller** | `DC01` | Windows Server 2025 | 4 GB–8 GB | 2 | 50 GB–60 GB | **Adapter 1:** NAT <br>**Adapter 2:** Host-Only |
-| **Client Workstation** | `PC01` | Windows 11 | 4 GB | 2 | 40 GB | **Adapter 1:** NAT <br>**Adapter 2:** Host-Only |
+| **Client Workstation** | `Windows10` | Windows 10 | 4 GB | 2 | 40 GB | **Adapter 1:** NAT <br>**Adapter 2:** Host-Only |
 
 ### Network IP Addressing Plan (`LabNet`)
-* **Subnet:** `192.168.10.0/24`
+* **Subnet:** `192.168.56.0/24`
 * **Domain Controller (`DC01`):** `192.168.56.2` (Static)
 * **Preferred DNS:** `127.0.0.1` (on DC01) / `192.168.56.2` (on Clients)
 * **Client DHCP Scope (Optional):** `192.168.56.50` – `192.168.56.150`
