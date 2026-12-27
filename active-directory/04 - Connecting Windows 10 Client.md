@@ -5,6 +5,6 @@
    * **IP Address:** `192.168.56.20`
    * **Subnet Mask:** `255.255.255.0`
    * **Preferred DNS:** `192.168.56.2`
-3. Join the domain via **Settings > System > About > Rename this PC (Advanced) > Click Change > Click Member Of > Select Domain** (or `sysdm.cpl`), enter `hiatus.local`, and authenticate with `unzwa\Administrator` using the domain admin account you made.
+3. Join the domain via **Settings > System > About > Rename this PC (Advanced) > Click Change > Click Member Of > Select Domain** (or `sysdm.cpl`), enter `meow.local`, and authenticate with `meow\Administrator` using the domain admin account you made.
 
 `Note: Once the hiatus.local domain join is confirmed, move the Windows 10 machine into the USA > Computer OU and add a brief description.`
